@@ -1,4 +1,4 @@
-ECHOES OF WAR
+# ECHOES OF WAR
 AI Game Jam — Master Project Instructions
 Purpose: This README is the shared source of truth for every human teammate and AI agent working on ECHOES OF WAR. Read it before changing project files. Keep it updated when the team agrees to a change.
 
@@ -207,13 +207,13 @@ R	Restart
 Esc	Pause / release mouse
 Left click	Capture mouse pointer when starting
 Controller
-Provide controller support if feasible:
-- Left stick: movement
-- Right stick: camera look
-- Right trigger: attack
-- South face button (A / Cross): dash
-- Start / Menu: pause
-Use Godot's Input Map actions rather than checking raw key codes throughout gameplay. Mouse and keyboard are the minimum required playable control scheme; controller support is a high-priority enhancement.
+Input	Action
+Left stick	Move
+Right stick	Camera look / aim
+Right trigger (RT)	Attack
+South face button (A / Cross)	Dash
+Start / Menu button	Pause / release mouse
+Use Godot's Input Map actions for controller buttons as well as keyboard/mouse, rather than checking raw button codes throughout gameplay. Mouse and keyboard are the minimum required playable control scheme; controller support is a high-priority enhancement.
 FPS feel
 - Mouse look should feel responsive and not jitter.
 - Movement should be smooth and predictable.
