@@ -1,0 +1,118 @@
+[gd_resource type="Theme" load_steps=13 format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/BarlowCondensed-Medium.ttf" id="1_body"]
+[ext_resource type="FontFile" path="res://assets/fonts/Cinzel-Bold.ttf" id="2_title"]
+
+[sub_resource type="StyleBoxFlat" id="sb_panel"]
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+bg_color = Color(0.055, 0.055, 0.063, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.549, 0.478, 0.333, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_btn_normal"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.055, 0.055, 0.063, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.549, 0.478, 0.333, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_btn_hover"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.13, 0.115, 0.09, 0.95)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.91, 0.761, 0.478, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_btn_pressed"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.2, 0.15, 0.09, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.91, 0.761, 0.478, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_btn_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.91, 0.761, 0.478, 1)
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty"]
+
+[sub_resource type="StyleBoxFlat" id="sb_health_fill"]
+bg_color = Color(0.702, 0.204, 0.173, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_trail_fill"]
+bg_color = Color(0.91, 0.761, 0.478, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_bar_bg"]
+bg_color = Color(0.055, 0.055, 0.063, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.549, 0.478, 0.333, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_boss_fill"]
+bg_color = Color(0.659, 0.196, 0.165, 1)
+
+[resource]
+default_font = ExtResource("1_body")
+default_font_size = 22
+BannerLabel/base_type = &"Label"
+BannerLabel/font_sizes/font_size = 64
+BannerLabel/fonts/font = ExtResource("2_title")
+BossFill/base_type = &"ProgressBar"
+BossFill/styles/background = SubResource("sb_empty")
+BossFill/styles/fill = SubResource("sb_boss_fill")
+BossName/base_type = &"Label"
+BossName/font_sizes/font_size = 26
+BossName/fonts/font = ExtResource("2_title")
+Button/colors/font_color = Color(0.91, 0.886, 0.816, 1)
+Button/colors/font_hover_color = Color(0.91, 0.761, 0.478, 1)
+Button/colors/font_pressed_color = Color(1, 0.9, 0.65, 1)
+Button/font_sizes/font_size = 24
+Button/fonts/font = ExtResource("2_title")
+Button/styles/focus = SubResource("sb_btn_focus")
+Button/styles/hover = SubResource("sb_btn_hover")
+Button/styles/normal = SubResource("sb_btn_normal")
+Button/styles/pressed = SubResource("sb_btn_pressed")
+HealthBar/base_type = &"ProgressBar"
+HealthBar/styles/background = SubResource("sb_empty")
+HealthBar/styles/fill = SubResource("sb_health_fill")
+Label/colors/font_color = Color(0.91, 0.886, 0.816, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 3
+Label/font_sizes/font_size = 22
+Panel/styles/panel = SubResource("sb_panel")
+PanelContainer/styles/panel = SubResource("sb_panel")
+SmallLabel/base_type = &"Label"
+SmallLabel/font_sizes/font_size = 18
+TitleLabel/base_type = &"Label"
+TitleLabel/font_sizes/font_size = 72
+TitleLabel/fonts/font = ExtResource("2_title")
+TrailBar/base_type = &"ProgressBar"
+TrailBar/styles/background = SubResource("sb_bar_bg")
+TrailBar/styles/fill = SubResource("sb_trail_fill")
