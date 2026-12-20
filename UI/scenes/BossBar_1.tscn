@@ -1,0 +1,81 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://UI/scripts/BossBar.gd" id="1_script"]
+[ext_resource type="Theme" path="res://UI/scenes/Theme.tres" id="2_theme"]
+
+[node name="BossBar" type="Control"]
+visible = false
+custom_minimum_size = Vector2(680, 56)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 680.0
+offset_bottom = 56.0
+mouse_filter = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Column" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="NameLabel" type="Label" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BossName"
+text = "BOSS"
+horizontal_alignment = 1
+
+[node name="BarRow" type="Control" parent="Column"]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TrailBar" type="ProgressBar" parent="Column/BarRow"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"TrailBar"
+value = 100.0
+show_percentage = false
+
+[node name="Bar" type="ProgressBar" parent="Column/BarRow"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"BossFill"
+value = 100.0
+show_percentage = false
+
+[node name="Ticks" type="Control" parent="Column/BarRow"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PhaseRow" type="HBoxContainer" parent="Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+alignment = 1
